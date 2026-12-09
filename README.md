@@ -119,9 +119,9 @@ Cada carpeta funciona por separado:
 
 ## Lista de revisión
 
-- [ ] Un solo `<h1>` y encabezados sin saltos
-- [ ] Sin scroll horizontal a 320 px
-- [ ] Probado a 768 px y 1024 px
-- [ ] Navegación con la tecla Tab y foco visible
-- [ ] Sin `href="#"`, estilos en línea ni `!important`
-- [ ] Sin errores en [validator.w3.org](https://validator.w3.org)
+- [X] Un solo `<h1>` y encabezados sin saltos
+- [X] Sin scroll horizontal a 320 px
+- [X] Probado a 768 px y 1024 px
+- [X] Navegación con la tecla Tab y foco visible
+- [X] Sin `href="#"`, estilos en línea ni `!important`
+- [X] Sin errores en [validator.w3.org](https://validator.w3.org)
