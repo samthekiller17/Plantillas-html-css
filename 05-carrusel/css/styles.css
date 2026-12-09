@@ -1,0 +1,29 @@
+/* ===== Tokens ===== */
+:root{--bg:#0f1720;--surface:#1a2535;--footer:#131d2a;--accent:#ffb347;--text:#fff;--muted:#94a3b8;--error:#ff6b6b;--pill:999px;--card:20px}
+/* ===== Reset ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+input,button{font:inherit}
+/* ===== Utilidades ===== */
+.container{width:min(100% - 2rem,70rem);margin-inline:auto}
+.section{padding-block:4rem}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.15}
+h2{font-size:clamp(1.5rem,4vw,2.25rem);line-height:1.2;margin-bottom:1rem}
+.muted{color:var(--muted)}
+.accent{color:var(--accent)}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.6rem 1.5rem;border:2px solid var(--accent);border-radius:var(--pill);background:var(--accent);color:var(--bg);font-weight:600;cursor:pointer;transition:transform .2s,filter .2s}
+.btn-primary:hover{filter:brightness(1.1)}
+.btn-primary:active{transform:scale(.96)}
+:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ===== Carrusel con scroll-snap ===== */
+.carousel{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.5rem}
+.testimonial-card{flex:0 0 85%;scroll-snap-align:start;padding:1.5rem;background:var(--surface);border-radius:var(--card)}
+.dots{display:flex;justify-content:center;gap:.75rem;margin-top:1rem}
+.dots a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--surface);transition:background .2s}
+.dots a:hover{background:var(--accent);color:var(--bg)}
+@media(min-width:1024px){.carousel{display:grid;grid-template-columns:repeat(3,1fr)}.dots{display:none}}

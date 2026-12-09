@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plantilla de práctica">
+  <title>dashboard-areas</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main>
+<div class="dashboard">
+  <header class="card top"><h1>Panel</h1></header>
+  <nav class="card side" aria-label="Panel"><a href="#stats">Resumen</a> <a href="#sales">Ventas</a></nav>
+  <section class="stats" id="stats" aria-label="Resumen"><p class="card">Usuarios: <strong>120</strong></p><p class="card">Ingresos: <strong>$8M</strong></p><p class="card">Reservas: <strong>45</strong></p></section>
+  <section class="card sales" id="sales"><h2>Ventas</h2>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabla de ventas"><table><thead><tr><th>Cliente</th><th>Plan</th><th>Fecha</th><th>Total</th></tr></thead><tbody><tr><td>Laura</td><td>Flexible</td><td>01/12/2026</td><td>$350.000</td></tr></tbody></table></div>
+  </section>
+</div>
+</main>
+</body>
+</html>

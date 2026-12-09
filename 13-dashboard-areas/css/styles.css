@@ -1,0 +1,20 @@
+/* Base */
+:root{--bg:#f3f5f9;--surface:#fff;--text:#1c2434;--muted:#5b6578;--accent:#3949ab;--error:#b3261e;--radius:12px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;padding:1rem}
+img{max-width:100%;height:auto;display:block}
+main{max-width:64rem;margin-inline:auto}
+h1,h2{line-height:1.2;margin-bottom:.75rem}
+.card{background:var(--surface);border-radius:var(--radius);padding:1.25rem}
+.btn{display:inline-block;min-height:44px;padding:.6rem 1.25rem;border:0;border-radius:var(--radius);background:var(--accent);color:#fff;font:inherit;text-decoration:none;cursor:pointer;transition:filter .2s}
+.btn:hover{filter:brightness(1.2)}
+:focus-visible{outline:3px solid #e65100;outline-offset:2px}
+
+.dashboard{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr);grid-template-areas:"top" "side" "stats" "sales"}
+.top{grid-area:top}.side{grid-area:side}.sales{grid-area:sales}
+.stats{grid-area:stats;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr))}
+.side a{display:inline-block;padding:.6rem;color:var(--accent)}
+.table-scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{padding:.75rem;text-align:left;border-bottom:1px solid #ddd}
+@media(min-width:768px){.dashboard{grid-template-columns:12rem minmax(0,1fr);grid-template-areas:"top top" "side stats" "side sales"}.side a{display:block}}

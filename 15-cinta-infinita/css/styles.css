@@ -1,0 +1,14 @@
+/* Base */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#0f1720;color:#fff;padding:2rem 1rem;text-align:center}
+main{max-width:48rem;margin-inline:auto}
+h1{margin-bottom:1.5rem}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.marquee{display:flex;overflow:hidden}
+.marquee ul{display:flex;flex-shrink:0;min-width:100%;justify-content:space-around;list-style:none;animation:scroll 10s linear infinite}
+.marquee li{padding:1rem 2rem}
+.marquee:hover ul{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-100%)}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none;transition:none}}

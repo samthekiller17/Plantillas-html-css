@@ -1,0 +1,17 @@
+/* Base */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#0f1720;color:#fff;padding:2rem 1rem;text-align:center}
+main{max-width:48rem;margin-inline:auto}
+h1{margin-bottom:1.5rem}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.flip{display:block;max-width:20rem;margin:auto;perspective:1000px;cursor:pointer}
+.flip-input{position:absolute;opacity:0}
+.flip-inner{display:grid;transform-style:preserve-3d;transition:transform .6s}
+/* Ambas caras en la misma celda */
+.face{grid-area:1/1;display:grid;place-items:center;min-height:14rem;padding:1rem;border-radius:20px;background:#1a2535;backface-visibility:hidden}
+.back{background:#ffb347;color:#0f1720;transform:rotateY(180deg)}
+.flip-input:checked+.flip-inner{transform:rotateY(180deg)}
+.flip-input:focus-visible+.flip-inner{outline:3px solid #fff}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none;transition:none}}

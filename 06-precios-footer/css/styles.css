@@ -1,0 +1,36 @@
+/* ===== Tokens ===== */
+:root{--bg:#0f1720;--surface:#1a2535;--footer:#131d2a;--accent:#ffb347;--text:#fff;--muted:#94a3b8;--error:#ff6b6b;--pill:999px;--card:20px}
+/* ===== Reset ===== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+input,button{font:inherit}
+/* ===== Utilidades ===== */
+.container{width:min(100% - 2rem,70rem);margin-inline:auto}
+.section{padding-block:4rem}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.15}
+h2{font-size:clamp(1.5rem,4vw,2.25rem);line-height:1.2;margin-bottom:1rem}
+.muted{color:var(--muted)}
+.accent{color:var(--accent)}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.6rem 1.5rem;border:2px solid var(--accent);border-radius:var(--pill);background:var(--accent);color:var(--bg);font-weight:600;cursor:pointer;transition:transform .2s,filter .2s}
+.btn-primary:hover{filter:brightness(1.1)}
+.btn-primary:active{transform:scale(.96)}
+:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ===== Precios ===== */
+.price-grid{display:grid;gap:1.5rem;margin-top:2rem}
+.price-card{display:flex;flex-direction:column;gap:1rem;padding:1.5rem;background:var(--surface);border-radius:var(--card);transition:transform .2s}
+.price-card:hover{transform:translateY(-6px)}
+.price-card ul{list-style-position:inside;flex:1}
+.price{font-size:2rem}
+.is-featured{background:var(--accent);color:var(--bg)}
+.is-featured .btn-primary{background:var(--bg);border-color:var(--bg);color:var(--text)}
+/* ===== Footer ===== */
+.site-footer{background:var(--footer);padding-block:1.5rem}
+.footer-bar{display:flex;flex-direction:column;gap:1rem}
+.footer-bar a{display:inline-block;padding:.6rem}
+@media(min-width:768px){.footer-bar{flex-direction:row;justify-content:space-between;align-items:center}}
+@media(min-width:1024px){.price-grid{grid-template-columns:repeat(3,1fr)}}

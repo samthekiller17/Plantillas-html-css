@@ -1,0 +1,14 @@
+/* Base */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#0f1720;color:#fff;padding:2rem 1rem;text-align:center}
+main{max-width:48rem;margin-inline:auto}
+h1{margin-bottom:1.5rem}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.appear{animation:fade-up .8s ease both}
+.later{animation-delay:.4s}
+.loader{width:3rem;height:3rem;margin:2rem auto;border:5px solid #334155;border-top-color:#ffb347;border-radius:50%;animation:spin 1s linear infinite}
+@keyframes fade-up{from{opacity:0;transform:translateY(24px)}}
+@keyframes spin{to{transform:rotate(1turn)}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none;transition:none}}
