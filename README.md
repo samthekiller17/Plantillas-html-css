@@ -94,6 +94,12 @@ Cada carpeta funciona por separado:
 | `38-skeleton-carga` | Marcador mientras carga | `background-position` |
 | `39-hamburguesa-a-x` | Icono de menú que se transforma | `:checked`, `rotate()` |
 
+### Carrusel de opiniones
+
+| Carpeta | Sirve para | Clave |
+|---|---|---|
+| `40-carrusel-opiniones-infinito` | Opiniones que avanzan solas y se desvanecen en los bordes | lista duplicada, `mask-image` |
+
 ## Conceptos rápidos
 
 - **Mobile-first:** primero los estilos de móvil y luego `@media (min-width: ...)` para pantallas grandes.
